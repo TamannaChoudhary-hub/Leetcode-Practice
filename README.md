@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0739-daily-temperatures) |
 | [0811-subdomain-visit-count](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0811-subdomain-visit-count) |
+| [0879-profitable-schemes](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0879-profitable-schemes) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0930-binary-subarrays-with-sum](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0509-fibonacci-number) |
+| [0879-profitable-schemes](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0879-profitable-schemes) |
 ## Recursion
 |  |
 | ------- |
@@ -605,8 +607,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0322-coin-change) |
+| [0879-profitable-schemes](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0879-profitable-schemes) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0879-profitable-schemes](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0879-profitable-schemes) |
 <!---LeetCode Topics End-->
