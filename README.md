@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0304-range-sum-query-2d-immutable) |
+| [0322-coin-change](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0454-4sum-ii](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0454-4sum-ii) |
 | [0455-assign-cookies](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0455-assign-cookies) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0152-maximum-product-subarray) |
+| [0322-coin-change](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0322-coin-change](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Monotonic Stack
@@ -598,4 +601,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0005-longest-palindromic-substring) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/TamannaChoudhary-hub/Leetcode-Practice/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
